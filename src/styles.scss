@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './variaveis.scss';
+
+body {
+    background-color: $bg-creme;
+    color: $bg-marrom-escuro;
+}
+
+button {
+    background-color: $bg-marrom-escuro;
+}
+
+button:hover {
+    background-color: $bg-marrom-claro;
+    transition: 0.4s;
+}
